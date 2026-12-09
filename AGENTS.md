@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-SigmaOS-westcos
+# AGENTS.md — SigmaOS-westcos
 
 Machine-readable rules for AI agents working in this repository.
 
