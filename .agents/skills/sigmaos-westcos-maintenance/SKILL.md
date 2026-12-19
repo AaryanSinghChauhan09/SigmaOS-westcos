@@ -1,6 +1,6 @@
 ---
 name: sigmaos-westcos-maintenance
-description: Maintain SigmaOS-westcos (system): SigmaOS integration for WestCOS driver: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-westcos (system): SigmaOS integration for WestCOS driver: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-westcos Maintenance & Parity Skill
