@@ -1,18 +1,37 @@
 # SigmaOS-westcos
 
-SigmaOS component: **westcos**.
+> SigmaOS component manager for WestCOS smart-card driver
 
-## Overview
-Bash component manager for WestCOS smart card driver following the launcher pattern.
+Package/config manager for the WestCOS smart-card middleware
+(`openct`/`opensc-tool` stack): installs the driver package, deploys
+`openct.conf`, and provides status/lifecycle helpers — same pattern as the
+other `sigmaos-*` app-manager components.
 
-## Commands
+## Details
 
-`sigmaos-westcos` — install/deploy/status/reset commands for the WestCOS driver package.
+- **Kind:** shell script (`sigmaos-westcos` in `bin/`)
+- **Language:** bash (POSIX-sh where possible)
+- **Maturity:** Implemented — `test.sh`: syntax + metadata + isolated-HOME
+  lifecycle checks
+- **License:** GPL-3.0-or-later
 
-- State persists under `$XDG_CONFIG_HOME/sigmaos/`.
+## Build & Test
+
+```sh
+bash -n bin/sigmaos-westcos
+test.sh
+```
+
+## Usage
+
+```sh
+sigmaos-westcos <install|deploy|status|remove|config|path>
+```
+
+Installs `openct` via sigmaos-pacman/pacman/apt (whichever exists), seeds
+`config/openct.conf` into the config dir, and reports driver status.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-smartcard](https://github.com/AaryanSinghChauhan09/SigmaOS-smartcard)
+- [SigmaOS-pki](https://github.com/AaryanSinghChauhan09/SigmaOS-pki)
