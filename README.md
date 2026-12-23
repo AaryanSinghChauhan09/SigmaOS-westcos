@@ -31,6 +31,11 @@ sigmaos-westcos <install|deploy|status|remove|config|path>
 Installs `openct` via sigmaos-pacman/pacman/apt (whichever exists), seeds
 `config/openct.conf` into the config dir, and reports driver status.
 
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-crypto](https://github.com/AaryanSinghChauhan09/SigmaOS-crypto)
