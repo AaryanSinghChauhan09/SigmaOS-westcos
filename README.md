@@ -33,5 +33,5 @@ Installs `openct` via sigmaos-pacman/pacman/apt (whichever exists), seeds
 
 ## See Also
 
-- [SigmaOS-smartcard](https://github.com/AaryanSinghChauhan09/SigmaOS-smartcard)
-- [SigmaOS-pki](https://github.com/AaryanSinghChauhan09/SigmaOS-pki)
+- [SigmaOS-crypto](https://github.com/AaryanSinghChauhan09/SigmaOS-crypto)
+- [SigmaOS-system-certificate-store](https://github.com/AaryanSinghChauhan09/SigmaOS-system-certificate-store)
