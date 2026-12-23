@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: expand README with usage, maturity, and agent guidance (2026-12-22)
+- **Last commit:** docs(readme): fix dead See Also links to renamed repos (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
