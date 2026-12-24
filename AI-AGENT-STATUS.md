@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-westcos
-- **Description:** SigmaOS integration for WestCOS driver: package management, config deployment, and CLI helpers.
+- **Description:** Integration for WestCOS driver: package management, config deployment, and CLI helpers.
 - **Implementation:** 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): fix dead See Also links to renamed repos (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
